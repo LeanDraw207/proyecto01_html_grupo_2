@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/styles.css">
+    <title>MiPrimerSitioLeandroRodriguez</title>
+</head>
+
+<body>
+
+    <header>
+    <!--Inicio de la pagina-->
+    <h1>Mi primer sitio - Leandro Rodríguez</h1>
+    <img src="/imagenes/Logo.png" alt="logo">
+</header>
+
+<nav>
+    <ul id="navegacion">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="Proyectos.html">Proyectos</a></li>
+        <li><a href="Contactos.html">Contactos</a></li>
+    </ul>
+</nav>
+
+<main>
+    <section id="intro">
+        <h2>Hola, soy estudiante de programación Fundamentos de Programación Web</h2>
+        <p>Aprendiendo HTML y CSS, paso a paso</p>
+        <a href="empezar.html">Empezar</a>
+    </section>
+
+    <section id="hobbies">
+        <h2>Mis Hobbies</h2>
+        <div class="hobbies-lista">
+            <div class="hobby">
+                <img src="/imagenes/Escribir.png" alt="Leandro escribiendo">
+                <p>Escribir</p>
+            </div>
+            <div class="hobby">
+                <img src="/imagenes/Dibujar.png" alt="Leandro dibujando">
+                <p>Dibujar</p>
+            </div>
+            <div class="hobby">
+                <img src="/imagenes/Leer.png" alt="Leandro leyendo">
+                <p>Leer</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre-mi">
+        <h2>Sobre mí</h2>
+        <div class="sobre-mi-contenido">
+            <img src="/imagenes/yo.png" alt="Yo">
+            <p>Soy Lean, estudio programación y Cine de animación, amo los videojuegos, escuchar música y dibujar, llevo escribiendo una historia para un manga desde hace años, actualmente está en producción. Suelo ser muy tímido pero tampoco me lleva mucho agarrar confianza. </p>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <h2>Contacto</h2>
+    <form action="fill">
+        <label for="nombre" class="sr-only">Nombre</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Nombre">
+
+        <label for="email" class="sr-only">Email</label>
+        <input type="email" id="email" name="email" placeholder="Email">
+
+        <button type="submit">Enviar</button>
+    </form>
+
+    <div class="footer-info">
+        <p>2026 Mi Primer Sitio - Jujuy</p>
+        <ul class="footer-links">
+            <li><a href="rodriguezleandro207@gmail.com">Email</a></li>
+            <li>-</li>
+            <li><a href="https://www.facebook.com/profile.php?id=100087983862793" target="_blank">Facebook</a></li>
+            <li>-</li>
+            <li><a href="https://github.com/LeanDraw207" target="_blank">Github</a></li>
+        </ul>
+    </div>
+</footer>
+
+</body>
+</html>
